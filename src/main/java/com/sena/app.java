@@ -7,9 +7,9 @@ public class app{
 
         // 1) creamos objetos (INSTANCIAS)
 
-        aprendiz aprendiz1 = new aprendiz("777947869", "Oscar Gallego", "OsGal@gmail.com", 25);
-        aprendiz aprendiz2 = new aprendiz("909644321", "María Torres", "MarTrr@gmail.com", 22);
-        aprendiz aprendiz3 = new aprendiz("173789193", "Max Verstapen", "MaxVS@gmail.com", 28);
+        aprendiz aprendiz1 = new aprendiz("1023456789", "Camilo cruz", "camiloc@gmail.com", 22);
+        aprendiz aprendiz2 = new aprendiz("9096547885", "Mariana lopez", "Marilopez@gmail.com", 26);
+        aprendiz aprendiz3 = new aprendiz("173789193", "Miller Medina", "Millerm@gmail.com", 25);
 
         // 2) guardamos los objetos en una lista
 
